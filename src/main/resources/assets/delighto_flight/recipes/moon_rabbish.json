@@ -1,0 +1,12 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:moon_rabbish",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "delighto_flight:moon_rabbish_crate"
+    }
+  ]
+}

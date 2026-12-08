@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "result": {
+    "item": "delighto_flight:lotus_root_crate"
+  },
+  "pattern": [
+    "LLL",
+    "LLL",
+    "LLL"
+  ],
+  "key": {
+    "L": {
+      "item": "delighto_flight:lotus_root"
+    }
+  },
+  "conditions": [
+    {
+      "type": "delighto_flight:required_items",
+      "items": [
+        "delighto_flight:lotus_root",
+        "delighto_flight:lotus_root_crate"
+      ]
+    }
+  ]
+}

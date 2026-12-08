@@ -1,0 +1,40 @@
+{
+  "type": "forge:ore_shaped",
+  "result": {
+    "item": "delighto_flight:mushroom_hotpot_block"
+  },
+  "pattern": [
+    "CRT",
+    "XSX",
+    "XFX"
+  ],
+  "key": {
+    "C": {
+      "item": "delighto_flight:clear_cloudshroom"
+    },
+    "R": {
+      "item": "delighto_flight:rainy_cloudshroom"
+    },
+    "T": {
+      "item": "delighto_flight:thunder_cloudshroom"
+    },
+    "X": {
+      "item": "farmers_future_delight:copper_ingot"
+    },
+    "S": {
+      "item": "farmersdelight:bone_broth"
+    },
+    "F": {
+      "item": "farmers_future_delight:campfire"
+    }
+  },
+  "conditions": [
+    {
+      "type": "delighto_flight:required_items",
+      "items": [
+        "farmers_future_delight:campfire",
+        "farmers_future_delight:copper_ingot"
+      ]
+    }
+  ]
+}

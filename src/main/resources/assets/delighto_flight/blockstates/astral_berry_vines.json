@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "berries=false,glow=false,tip=false": {
+      "model": "delighto_flight:astral_berry_vines"
+    },
+    "berries=false,glow=true,tip=false": {
+      "model": "delighto_flight:astral_berry_vines"
+    },
+    "berries=false,glow=false,tip=true": {
+      "model": "delighto_flight:astral_berry_vines_end"
+    },
+    "berries=false,glow=true,tip=true": {
+      "model": "delighto_flight:astral_berry_vines_end"
+    },
+    "berries=true,glow=false,tip=false": {
+      "model": "delighto_flight:astral_berry_vines_berries"
+    },
+    "berries=true,glow=false,tip=true": {
+      "model": "delighto_flight:astral_berry_vines_berries_end"
+    },
+    "berries=true,glow=true,tip=false": {
+      "model": "delighto_flight:astral_berry_vines_berries_glow"
+    },
+    "berries=true,glow=true,tip=true": {
+      "model": "delighto_flight:astral_berry_vines_berries_glow_end"
+    }
+  }
+}

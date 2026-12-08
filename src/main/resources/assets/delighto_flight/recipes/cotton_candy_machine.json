@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "c": {
+      "type": "forge:ore_dict",
+      "ore": "ingotCopper"
+    },
+    "m": {
+      "item": "minecraft:magma"
+    },
+    "s": {
+      "item": "farmers_future_delight:smooth_stone"
+    },
+    "b": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "pattern": [
+    "c c",
+    "cmc",
+    "sbs"
+  ],
+  "result": {
+    "item": "delighto_flight:cotton_candy_machine"
+  },
+  "conditions": [
+    {
+      "type": "delighto_flight:required_items",
+      "items": [
+        "farmers_future_delight:smooth_stone"
+      ]
+    }
+  ]
+}

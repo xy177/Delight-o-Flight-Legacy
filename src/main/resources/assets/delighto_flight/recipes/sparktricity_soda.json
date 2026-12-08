@@ -1,0 +1,20 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:sparktricity_soda"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:ice"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "delighto_flight:thunder_cloudshroom"
+    },
+    {
+      "type": "delighto_flight:potion"
+    }
+  ]
+}

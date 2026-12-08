@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodDough"
+    },
+    {
+      "item": "delighto_flight:waxing_crescent_silvermelon_slice"
+    },
+    {
+      "item": "farmers_future_delight:honey_bottle"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 1,
+    "item": "delighto_flight:waxing_crescent_cake"
+  }
+}

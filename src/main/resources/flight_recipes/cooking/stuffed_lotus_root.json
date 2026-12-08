@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodDough"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllEgg"
+    },
+    {
+      "item": "delighto_flight:lotus_root_slice"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllporkraw"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 2,
+    "item": "delighto_flight:stuffed_lotus_root"
+  }
+}

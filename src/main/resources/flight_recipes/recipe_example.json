@@ -1,0 +1,56 @@
+{
+  "usage": [
+    "首次启动生成默认配方。编辑、添加或删除对应子目录中的 JSON，再重启游戏或服务器。",
+    "The first launch installs the default recipes. Edit, add or delete JSON files in the matching subdirectory, then restart the game or server.",
+    "将下面任一示例的 recipe 对象单独保存为 directory 下的一个 .json 文件。同一原料命中多条配方时，按文件名排序使用第一条。",
+    "Save the recipe object of any example below as a separate .json file under its directory. If more than one recipe matches, the first filename in sorted order wins.",
+    "物品用 item 指定注册名，可用 data 指定元数据。矿物词典原料使用 type 为 forge:ore_dict 和 ore 字段。",
+    "Use item for the registry name and optional data for metadata. Ore Dictionary ingredients use type forge:ore_dict and the ore field.",
+    "分发整合包时一起复制 recipes_initialized 文件，以保留删除过的默认配方。",
+    "Include the recipes_initialized file when distributing your modpack so deleted default recipes stay removed.",
+    "专用服务器使用自己的配方文件。整合包可同步分发给客户端，供 JEI 显示。",
+    "A dedicated server uses its own recipe files. Distribute the same files to clients in the modpack for JEI display."
+  ],
+  "spinning": {
+    "directory": "spinning",
+    "description": [
+      "棉花糖机接受 1 至 3 格原料，顺序不限。spinningtime 是游戏刻数，color 是十进制 RGB 颜色。",
+      "The Cotton Candy Machine takes 1 to 3 ingredients in any order. spinningtime is in game ticks and color is a decimal RGB value."
+    ],
+    "recipe": {
+      "type": "delighto_flight:spinning",
+      "ingredients": [
+        { "item": "minecraft:sugar" },
+        { "item": "delighto_flight:cloud" },
+        { "item": "minecraft:apple" }
+      ],
+      "result": { "item": "delighto_flight:apple_cotton_candy", "count": 1 },
+      "spinningtime": 200,
+      "color": 16107172
+    }
+  },
+  "filling": {
+    "directory": "filling",
+    "description": [
+      "手持 ingredient 指定的原料右击月饼皮。result 填方块注册名。",
+      "Right-click the Raw Mooncake Skin with the ingredient. Set result to a block registry name."
+    ],
+    "recipe": {
+      "type": "delighto_flight:raw_moon_cake_filling",
+      "ingredient": { "item": "delighto_flight:rabbish_mooncake_filling" },
+      "result": "delighto_flight:raw_gaint_rabbish_moon_cake"
+    }
+  },
+  "space_conversion": {
+    "directory": "space_conversion",
+    "description": [
+      "在篮中放入原料，再用幻翼膜气球起飞。result 中的 count 表示每件原料对应的产出数量。",
+      "Place the ingredient in a basket and launch it with a Phantom Membrane Balloon. The result count is produced per input item."
+    ],
+    "recipe": {
+      "type": "delighto_flight:space_conversion",
+      "ingredient": { "item": "minecraft:nether_star" },
+      "result": { "item": "delighto_flight:stardrop", "count": 1 }
+    }
+  }
+}

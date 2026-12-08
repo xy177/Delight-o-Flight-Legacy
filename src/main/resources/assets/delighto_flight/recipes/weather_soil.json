@@ -1,0 +1,14 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:weather_soil"
+  },
+  "ingredients": [
+    {
+      "item": "farmersdelight:rich_soil"
+    },
+    {
+      "item": "delighto_flight:cloud"
+    }
+  ]
+}

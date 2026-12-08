@@ -1,0 +1,8 @@
+{
+  "conditions": {
+    "required_items": "com.xy177.delightoflightlegacy.FlightRecipeHooks$RequiredItems"
+  },
+  "ingredients": {
+    "potion": "com.xy177.delightoflightlegacy.FlightRecipeHooks$PotionInput"
+  }
+}

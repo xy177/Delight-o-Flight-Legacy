@@ -1,0 +1,12 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:cloud_berries",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "delighto_flight:cloud_berry_bag"
+    }
+  ]
+}

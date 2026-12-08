@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "rhizome_age=0,waterlogged=false": {
+      "model": "delighto_flight:lotus_rhizome_stage0"
+    },
+    "rhizome_age=0,waterlogged=true": {
+      "model": "delighto_flight:lotus_rhizome_stage0"
+    },
+    "rhizome_age=1,waterlogged=false": {
+      "model": "delighto_flight:lotus_rhizome_stage1"
+    },
+    "rhizome_age=1,waterlogged=true": {
+      "model": "delighto_flight:lotus_rhizome_stage1"
+    }
+  }
+}

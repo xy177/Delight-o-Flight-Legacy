@@ -1,0 +1,24 @@
+{
+  "parent": "delighto_flight:main/root",
+  "criteria": {
+    "get_lotus_night": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "delighto_flight.advancement.get_lotus_night.desc"
+    },
+    "icon": {
+      "item": "delighto_flight:wild_lotus"
+    },
+    "title": {
+      "translate": "delighto_flight.advancement.get_lotus_night"
+    }
+  },
+  "requirements": [
+    [
+      "get_lotus_night"
+    ]
+  ]
+}

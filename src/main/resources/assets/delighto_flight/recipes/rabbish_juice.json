@@ -1,0 +1,17 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:rabbish_juice"
+  },
+  "ingredients": [
+    {
+      "item": "delighto_flight:moon_rabbish"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "farmersdelight:milk_bottle"
+    }
+  ]
+}

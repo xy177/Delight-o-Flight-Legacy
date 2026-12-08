@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "foodDough"
+    }
+  },
+  "pattern": [
+    "D D",
+    "DDD"
+  ],
+  "result": {
+    "item": "delighto_flight:raw_moon_cake_skin"
+  }
+}

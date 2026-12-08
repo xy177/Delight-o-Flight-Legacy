@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "half=lower,waterlogged=false": {
+      "model": "delighto_flight:lotus_rhizome_stage0"
+    },
+    "half=lower,waterlogged=true": {
+      "model": "delighto_flight:lotus_rhizome_stage0"
+    },
+    "half=upper,waterlogged=false": {
+      "model": "delighto_flight:wild_lotus_top"
+    },
+    "half=upper,waterlogged=true": {
+      "model": "delighto_flight:wild_lotus_top"
+    }
+  }
+}

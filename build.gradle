@@ -1,0 +1,60 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:3.0.197'
+    }
+}
+
+apply plugin: 'net.minecraftforge.gradle'
+
+group = 'com.xy177.delightoflightlegacy'
+version = '1.0.0'
+sourceCompatibility = targetCompatibility = JavaVersion.VERSION_1_8
+compileJava.options.encoding = 'UTF-8'
+
+minecraft {
+    mappings channel: 'snapshot', version: '20171003-1.12'
+    runs {
+        client {
+            workingDirectory file('run/client')
+        }
+        server {
+            workingDirectory file('run/server')
+        }
+    }
+}
+
+repositories {
+    maven { url = 'https://cursemaven.com/' }
+    maven { url = 'https://maven.blamejared.com/' }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2859'
+    implementation fg.deobf('curse.maven:farmers-delight-legacy-1517486:9701005')
+    implementation fg.deobf('curse.maven:farmers-future-delight-1637097:10030963')
+    compileOnly 'mezz.jei:jei_1.12.2:4.16.1.1013:api'
+    compileOnly 'curse.maven:hwyla-253449:2568751'
+    compileOnly 'curse.maven:the-one-probe-245211:2667280'
+    compileOnly 'curse.maven:serene-seasons-291874:2799213'
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filteringCharset = 'UTF-8'
+    filesMatching('mcmod.info') {
+        expand(version: project.version)
+    }
+}
+
+jar {
+    manifest.attributes(
+        'FMLCorePlugin': 'com.xy177.delightoflightlegacy.core.FlightLoadingPlugin',
+        'FMLCorePluginContainsFMLMod': 'true',
+        'Implementation-License': 'GNU LESSER GENERAL PUBLIC LICENSE Version 2.1'
+    )
+    finalizedBy 'reobfJar'
+}

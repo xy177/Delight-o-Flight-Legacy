@@ -1,0 +1,30 @@
+{
+  "type": "forge:ore_shaped",
+  "result": {
+    "item": "delighto_flight:moonshade_nectar"
+  },
+  "pattern": [
+    "P",
+    "S",
+    "H"
+  ],
+  "key": {
+    "P": {
+      "item": "delighto_flight:moonshade_petals"
+    },
+    "S": {
+      "item": "minecraft:sugar"
+    },
+    "H": {
+      "item": "farmers_future_delight:honey_bottle"
+    }
+  },
+  "conditions": [
+    {
+      "type": "delighto_flight:required_items",
+      "items": [
+        "farmers_future_delight:honey_bottle"
+      ]
+    }
+  ]
+}

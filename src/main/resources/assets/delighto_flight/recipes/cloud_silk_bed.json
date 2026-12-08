@@ -1,0 +1,19 @@
+{
+  "type": "forge:ore_shaped",
+  "result": {
+    "item": "delighto_flight:cloud_silk_bed"
+  },
+  "pattern": [
+    "###",
+    "XXX"
+  ],
+  "key": {
+    "#": {
+      "item": "delighto_flight:cloud_silk_block"
+    },
+    "X": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    }
+  }
+}

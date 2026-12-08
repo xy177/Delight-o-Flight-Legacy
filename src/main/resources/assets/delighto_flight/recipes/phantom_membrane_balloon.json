@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PCP",
+    "LP "
+  ],
+  "key": {
+    "C": {
+      "item": "delighto_flight:cloud"
+    },
+    "L": {
+      "item": "minecraft:lead"
+    },
+    "P": {
+      "item": "farmers_future_delight:phantom_membrane"
+    }
+  },
+  "result": {
+    "item": "delighto_flight:phantom_membrane_balloon"
+  },
+  "conditions": [
+    {
+      "type": "delighto_flight:required_items",
+      "items": [
+        "farmers_future_delight:phantom_membrane"
+      ]
+    }
+  ]
+}

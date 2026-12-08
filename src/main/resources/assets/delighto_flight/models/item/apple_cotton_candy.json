@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "delighto_flight:item/apple_cotton_candy"
+  }
+}

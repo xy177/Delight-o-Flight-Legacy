@@ -1,0 +1,26 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:bird_feed"
+  },
+  "ingredients": [
+    [
+      {
+        "type": "forge:ore_dict",
+        "ore": "listAllgrain"
+      },
+      {
+        "type": "forge:ore_dict",
+        "ore": "cropWheat"
+      }
+    ],
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllseed"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllseed"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "cropRice"
+    },
+    {
+      "item": "delighto_flight:lotus_leaf"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllfishraw"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "cropCabbage"
+    }
+  ],
+  "result": {
+    "item": "delighto_flight:lotus_leaf_rice_block"
+  }
+}

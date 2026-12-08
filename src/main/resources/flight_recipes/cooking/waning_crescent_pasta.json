@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "cooked_eggs"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodPasta"
+    },
+    {
+      "item": "delighto_flight:waning_crescent_silvermelon_slice"
+    },
+    {
+      "item": "delighto_flight:waning_crescent_silvermelon_slice"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "item": "delighto_flight:waning_crescent_pasta"
+  }
+}

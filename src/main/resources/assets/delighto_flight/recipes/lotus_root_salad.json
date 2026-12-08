@@ -1,0 +1,29 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:lotus_root_salad"
+  },
+  "ingredients": [
+    {
+      "item": "delighto_flight:lotus_root_slice"
+    },
+    {
+      "item": "delighto_flight:lotus_root_slice"
+    },
+    {
+      "item": "delighto_flight:lotus_root_slice"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "delighto_flight:required_items",
+      "items": [
+        "delighto_flight:lotus_root_salad",
+        "delighto_flight:lotus_root_slice"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:astral_berry_smoothie"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:ice"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "delighto_flight:astral_berries"
+    },
+    {
+      "item": "minecraft:melon"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ]
+}

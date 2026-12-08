@@ -1,0 +1,14 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:moonshade_nectar_bread"
+  },
+  "ingredients": [
+    {
+      "item": "delighto_flight:moonshade_nectar"
+    },
+    {
+      "item": "minecraft:bread"
+    }
+  ]
+}

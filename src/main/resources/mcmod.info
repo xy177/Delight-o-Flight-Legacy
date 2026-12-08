@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "delighto_flight",
+    "name": "Delight o' Flight Legacy",
+    "description": "An addon for Farmer's Delight about sky\\nA Minecraft 1.12.2 port of Delight o' Flight, a sky-themed add-on for Farmer's Delight.",
+    "version": "${version}",
+    "license": "GNU LESSER GENERAL PUBLIC LICENSE Version 2.1",
+    "mcversion": "1.12.2",
+    "url": "https://github.com/xy177/Delight-o-Flight-Legacy",
+    "authorList": ["xy177"],
+    "credits": "Original mod by CloudMeow. Artwork by StarOcean. Thanks to Leo_Lezury.",
+    "logoFile": "logo.png"
+  }
+]

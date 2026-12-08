@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "result": {
+    "item": "delighto_flight:cloud_bread"
+  },
+  "pattern": [
+    " # ",
+    " X ",
+    " M "
+  ],
+  "key": {
+    "#": {
+      "item": "delighto_flight:cloud"
+    },
+    "X": {
+      "item": "delighto_flight:clear_cloudshroom"
+    },
+    "M": {
+      "type": "forge:ore_dict",
+      "ore": "listAllmilk"
+    }
+  }
+}

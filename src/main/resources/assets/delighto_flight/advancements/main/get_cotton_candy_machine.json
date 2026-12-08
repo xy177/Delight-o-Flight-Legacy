@@ -1,0 +1,28 @@
+{
+  "parent": "delighto_flight:main/root",
+  "criteria": {
+    "get_cotton_candy_machine": {
+      "conditions": {
+        "block": "delighto_flight:cotton_candy_machine"
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "delighto_flight.advancement.get_cotton_candy_machine.desc"
+    },
+    "icon": {
+      "count": 1,
+      "item": "delighto_flight:cotton_candy_machine"
+    },
+    "title": {
+      "translate": "delighto_flight.advancement.get_cotton_candy_machine"
+    }
+  },
+  "requirements": [
+    [
+      "get_cotton_candy_machine"
+    ]
+  ]
+}

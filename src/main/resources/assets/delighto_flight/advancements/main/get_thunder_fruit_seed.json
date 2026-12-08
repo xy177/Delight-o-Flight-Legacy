@@ -1,0 +1,31 @@
+{
+  "parent": "delighto_flight:main/root",
+  "criteria": {
+    "get_thuder_fruit_seed": {
+      "conditions": {
+        "items": [
+          {
+            "item": "delighto_flight:thunder_fruit_seeds"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "delighto_flight.advancement.get_thuder_fruit_seed.desc"
+    },
+    "icon": {
+      "item": "delighto_flight:thunder_fruit"
+    },
+    "title": {
+      "translate": "delighto_flight.advancement.get_thuder_fruit_seed"
+    }
+  },
+  "requirements": [
+    [
+      "get_thuder_fruit_seed"
+    ]
+  ]
+}

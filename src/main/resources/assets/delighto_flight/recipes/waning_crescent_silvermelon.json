@@ -1,0 +1,16 @@
+{
+  "type": "forge:ore_shaped",
+  "result": {
+    "item": "delighto_flight:waning_crescent_silvermelon"
+  },
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "delighto_flight:waning_crescent_silvermelon_slice"
+    }
+  }
+}

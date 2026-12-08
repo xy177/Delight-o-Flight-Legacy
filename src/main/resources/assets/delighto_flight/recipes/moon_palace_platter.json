@@ -1,0 +1,24 @@
+{
+  "type": "forge:ore_shapeless",
+  "result": {
+    "item": "delighto_flight:moon_palace_platter"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:cooked_rabbit"
+    },
+    {
+      "item": "delighto_flight:moon_rabbish"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "cropCabbage"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ]
+}

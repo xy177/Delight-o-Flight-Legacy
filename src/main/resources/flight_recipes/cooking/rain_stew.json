@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllchickenraw"
+    },
+    {
+      "item": "delighto_flight:rainy_cloudshroom"
+    },
+    {
+      "item": "minecraft:sugar_cane"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "item": "delighto_flight:rain_stew"
+  }
+}
